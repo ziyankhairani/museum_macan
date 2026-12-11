@@ -1,0 +1,32 @@
+/* katalog.css - tambahan gaya untuk halaman database (Tugas 13) */
+.tabel-katalog { width: 100%; border-collapse: collapse; background: #fff; margin-top: 25px; font-size: 15px; }
+.tabel-katalog th, .tabel-katalog td { padding: 12px 14px; text-align: left; border-bottom: 1px solid #ccc3c0; }
+.tabel-katalog th { background: #4a4a4a; color: #fff; font-weight: 600; font-size: 13px; letter-spacing: .5px; }
+.tabel-katalog tbody tr:hover { background: #f3d5cf; }
+.tabel-katalog .kosong { text-align: center; padding: 30px; color: #8f5f6b; }
+.tabel-geser { overflow-x: auto; }
+.pesan { max-width: 700px; padding: 12px 16px; margin: 20px 0 0; font-size: 15px; }
+.pesan-ok { background: #dfeee4; border: 1px solid #5b9b72; color: #2e5d42; }
+.pesan-galat { background: #f6dede; border: 1px solid #c65b5b; color: #7a2b2b; }
+.pesan ul { margin: 0; padding-left: 18px; }
+.form-group input[type="number"],
+.form-group input[type="password"] { width: 100%; padding: 12px; border: 1px solid #ccc3c0; box-sizing: border-box; font-family: inherit; }
+.aksi-form { display: flex; gap: 14px; align-items: center; }
+.aksi-form a { color: #8f5f6b; }
+
+/* Tugas 14 - tombol aksi Edit / Delete pada tabel katalog */
+.aksi-baris { white-space: nowrap; }
+.aksi-baris form { display: inline; margin: 0; }
+.btn-kecil { display: inline-block; padding: 6px 12px; font-size: 13px; font-family: inherit; border: 1px solid #4a4a4a; background: #fff; color: #4a4a4a; cursor: pointer; text-decoration: none; line-height: 1.2; }
+.btn-kecil:hover { background: #4a4a4a; color: #fff; }
+.btn-hapus { border-color: #c65b5b; color: #7a2b2b; }
+.btn-hapus:hover { background: #c65b5b; color: #fff; }
+
+/* Kotak pencarian katalog (pengunjung) */
+.form-cari { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 20px 0 6px; max-width: 700px; }
+.form-cari input[type="search"] { flex: 1 1 260px; padding: 12px; border: 1px solid #ccc3c0; box-sizing: border-box; font-family: inherit; }
+.form-cari a { color: #8f5f6b; }
+.tautan-tambah { display: inline-block; margin-top: 16px; }
+
+/* Photography Collection / Detail yang dibaca dari database */
+.foto-kosong { display: flex; align-items: center; justify-content: center; min-height: 220px; background: #e4ddd9; color: #8f5f6b; font-size: 14px; }

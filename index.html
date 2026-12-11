@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Museum MACAN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo museum macan.jpeg" alt="" Museum MACAN logo">
+            <h1>Museum MACAN</h1>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="collection.html">Photography Collection</a>
+            <a href="exhibitions.html">Exhibitions</a>
+            <a href="katalog.php">Database Catalog</a>
+            <a href="book_visit.php">Book a Visit</a>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search collection...">
+            <button type="button" id="search-button">⌕</button>
+        </div>
+        <div class="header-info">
+            <p>DIGITAL ARCHIVE</p>
+            <p>MODERN & CONTEMPORARY ART</p>
+            <p>2026</p>
+        </div>
+    </header>
+    <main class="home-page">
+        <section class="intro" id="home">
+            <p class="intro-label">MODERN & CONTEMPORARY PHOTOGRAPHY</p>
+            <h2>Explore Photography<br>at Museum MACAN</h2>
+            <p class="intro-text">Discover photography as a form of artistic expression through selected works,
+                exhibitions, and visual references. This website provides an accessible space to explore photography
+                from different perspectives.</P>
+        </section>
+        <section class="museum" id="about">
+            <h2>About Museum MACAN</h2>
+            <div class="museum-content">
+                <img src="museum macan.jpeg" alt="Museum MACAN building">
+                <div class="museum-text">
+                    <p>Museum MACAN presents modern and contemporary art through exhibitions, collections, and public
+                        programs.</p>
+                    <p>Explore photography as a visual reference and discover
+                        different perspectives through selected works and exhibitions.</p>
+
+                    <div class="museum-focus" id="photography-focus">
+                        <div>
+                            <span>01</span>
+                            <p>Explore visual references</p>
+                        </div>
+                        <div>
+                            <span>02</span>
+                            <p>Discover contemporary perspectives</p>
+                        </div>
+                        <div>
+                            <span>03</span>
+                            <p>Learn through photography</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="home-sections">
+            <section class="collection-filter">
+                <h2>Filter Collection</h2>
+                <div class="filter-options">
+                    <div class="filter-category">
+                        <h3>Category</h3>
+                        <label>
+                            <input type="checkbox" value="portrait">
+                            Portrait Photography
+                        </label>
+                        <label>
+                            <input type="checkbox" value="documentary">
+                            Documentary Photography
+                        </label>
+                        <label>
+                            <input type="checkbox" value="contemporary">
+                            Contemporary Photography
+                        </label>
+                    </div>
+                    <div class="filter-media">
+                        <h3>Media</h3>
+                        <select id="media-filter">
+                            <option value="all">All Media</option>
+                            <option value="digital-print">Digital Print</option>
+                            <option value="photograph">Photograph</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+            <section class="collection">
+                <h2>Photography Collection</h2>
+                <div class="collection-cards">
+                    <div class="collection-card" data-category="portrait" data-media="photograph">
+                        <a href="collection.html#portrait">
+                            <img src="keonho.jpeg" alt="Portrait Photography">
+                        </a>
+                        <h3>Portrait Photography</h3>
+                        <p>Explore photographic works that focus on people, identity, and individual perspectives.</p>
+                        <a href="collection.html#portrait">See Collection →</a>
+                    </div>
+                    <div class="collection-card" data-category="documentary" data-media="photograph">
+                        <a href="collection.html#documentary">
+                            <img src="documentary.jpeg" alt="Documentary Photography">
+                        </a>
+                        <h3>Documentary Photography</h3>
+                        <p>Discover works that document people, places, events, and everyday experiences.</p>
+                        <a href="collection.html#documentary">See Collection →</a>
+                    </div>
+                    <div class="collection-card" data-category="contemporary" data-media="digital-print">
+                        <a href="collection.html#contemporary">
+                            <img src="contemporaryy.jpeg" alt="Contemporary Photography">
+                        </a>
+                        <h3>Contemporary Photography</h3>
+                        <p>Discover photographic works that explore contemporary ideas and visual approaches.</p>
+                        <a href="collection.html#contemporary">See Collection →</a>
+                    </div>
+                </div>
+                <a href="collection.html" class="section-link">See all →</a>
+            </section>
+
+            <section class="special-feature">
+                <div class="special-feature-text">
+
+                    <h2>Special<br>Selection</h2>
+
+                    <p>
+                        A few photos of people and moments worth keeping.
+                    </p>
+
+                    <a href="collection.html#special" class="section-link">
+                        View Special Selection →
+                    </a>
+                </div>
+
+                <div class="special-feature-image">
+                    <a href="collection.html#special">
+                        <img src="special1.jpeg" alt="Special Selection photo 1" class="special-photo photo-one">
+                        <img src="special2.jpeg" alt="Special Selection photo 2" class="special-photo photo-two">
+                        <img src="special3.jpeg" alt="Special Selection photo 3" class="special-photo photo-three">
+                    </a>
+                </div>
+            </section>
+
+            <section class="exhibitions">
+                <div class="exhibitions-text">
+                    <h2>Photography Exhibitions</h2>
+                    <p>Discover exhibitions that explore photography, visual culture, and contemporary perspectives.</p>
+                    <a href="exhibitions.html" class="section-link">View Exhibitions →</a>
+                </div>
+                <div class="exhibitions-image">
+                    <img src="exhibition.jpeg" alt="Photography Exhibition">
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Visit</h3>
+                <h4>Opening Hours</h4>
+                <p>
+                    Monday – Saturday<br>
+                    10.00 – 19.00<br>
+                    Last entry: 18.30
+                </p>
+                <p>
+                    Museum MACAN<br>
+                    Jakarta, Indonesia
+                </p>
+            </div>
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="collection.html">Photography Collection</a>
+                <a href="exhibitions.html">Exhibitions</a>
+                <a href="index.html">Home</a>
+            </div>
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <a href="index.html#about">About Museum MACAN</a>
+                <a href="index.html#photography-focus">Photography Focus</a>
+                <a href="tel:088212604017">Contact</a>
+            </div>
+            <div class="footer-column">
+                <h3>Stay Connected</h3>
+                <p>Follow our latest exhibitions, photography programs, and updates.</p>
+                <a href="https://instagram.com/ziyankhairani">Instagram</a>
+                <a href="https://x.com/eulaliye">X</a>
+                <a href="https://youtube.com/@cortis_bighit">YouTube</a>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">Copyright © 2026 Ziyan Khairani - 250911720677</p>
+    </footer>
+    <script>
+        const filters = document.querySelectorAll('.filter-category input[type="checkbox"]');
+        const mediaFilter = document.getElementById('media-filter');
+        const cards = document.querySelectorAll('.collection-card');
+
+        function applyFilters() {
+            const selectedCategories = Array.from(filters)
+                .filter(filter => filter.checked)
+                .map(filter => filter.value);
+
+            const selectedMedia = mediaFilter.value;
+
+            cards.forEach(card => {
+                const category = card.dataset.category;
+                const media = card.dataset.media;
+
+                const categoryMatch =
+                    selectedCategories.length === 0 ||
+                    selectedCategories.includes(category);
+
+                const mediaMatch =
+                    selectedMedia === 'all' ||
+                    selectedMedia === media;
+
+                if (categoryMatch && mediaMatch) {
+                    card.style.display = '';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        filters.forEach(filter => {
+            filter.addEventListener('change', applyFilters);
+        });
+
+        mediaFilter.addEventListener('change', applyFilters);
+    </script>
+    <script>
+        const searchInput = document.getElementById('search-input');
+        const searchButton = document.getElementById('search-button');
+
+        function searchCollection() {
+            const keyword = searchInput.value.trim().toLowerCase();
+
+            if (keyword === '') {
+                return;
+            }
+
+            document.body.classList.add('page-exit');
+
+            setTimeout(function () {
+                window.location.href = `collection.html?search=${encodeURIComponent(keyword)}`;
+            }, 400);
+        }
+
+        searchButton.addEventListener('click', searchCollection);
+
+        searchInput.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter') {
+                searchCollection();
+            }
+        });
+    </script>
+
+    <script src="search.js"></script>
+
+    <script>
+        const pageLinks = document.querySelectorAll('a[href]');
+
+        pageLinks.forEach(link => {
+            link.addEventListener('click', function (event) {
+                const href = this.getAttribute('href');
+
+                if (
+                    !href ||
+                    href.startsWith('#') ||
+                    href.includes('#') ||
+                    href.startsWith('http') ||
+                    href.startsWith('mailto:') ||
+                    href.startsWith('tel:')
+                ) {
+                    return;
+                }
+
+                if (href.includes('#')) {
+                    window.location.href = href;
+                    return;
+                }
+
+
+                event.preventDefault();
+
+                document.body.classList.add('page-exit');
+
+                setTimeout(function () {
+                    window.location.href = href;
+                }, 400);
+            });
+        });
+    </script>
+
+</body>
+
+</html>

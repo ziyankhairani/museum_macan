@@ -1,0 +1,5 @@
+# Folder foto koleksi: hanya untuk gambar, skrip tidak boleh dijalankan dari sini
+Options -Indexes
+<FilesMatch "\.(php|phtml|phar)$">
+    Require all denied
+</FilesMatch>

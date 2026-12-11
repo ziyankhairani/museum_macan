@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Collection Detail - Museum MACAN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo museum macan.jpeg" alt="" Museum MACAN logo">
+            <h1>Museum MACAN</h1>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="collection.html">Photography Collection</a>
+            <a href="exhibitions.html">Exhibitions</a>
+            <a href="katalog.php">Database Catalog</a>
+            <a href="book_visit.php">Book a Visit</a>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search collection...">
+            <button type="button" id="search-button">⌕</button>
+        </div>
+        <div class="header-info">
+            <p>DIGITAL ARCHIVE</p>
+            <p>MODERN & CONTEMPORARY ART</p>
+            <p>2026</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="detail-page">
+            <p class="intro-label">MUSEUM MACAN DIGITAL ARCHIVE</p>
+            <h2>Jang Wonyoung</h2>
+            <div class="detail-line"></div>
+            <div class="detail-layout">
+                <div class="detail-image">
+                    <img src="wony.jpeg" alt="Portrit of Wonyoung">
+                </div>
+                <div class="detail-info">
+
+                    <div class="metadata">
+                        <div>
+                            <span>Title</span>
+                            <p>Jang Wonyoung</p>
+                        </div>
+                        <div>
+                            <span>Creator</span>
+                            <p>Not specified</p>
+                        </div>
+                        <div>
+                            <span>Date</span>
+                            <p>2026</p>
+                        </div>
+                        <div>
+                            <span>Medium</span>
+                            <p>Digital Photograph</p>
+                        </div>
+                        <div>
+                            <span>Category</span>
+                            <p>Portrait Photography</p>
+                        </div>
+                        <div id="people-metadata" style="display: none;">
+                            <span>People</span>
+                            <p>Not specified</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="collection.html" class="back-link">← Back to Photography Collection</a>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Visit</h3>
+                <h4>Opening Hours</h4>
+                <p>
+                    Monday – Saturday<br>
+                    10.00 – 19.00<br>
+                    Last entry: 18.30
+                </p>
+                <p>
+                    Museum MACAN<br>
+                    Jakarta, Indonesia
+                </p>
+            </div>
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="collection.html">Photography Collection</a>
+                <a href="exhibitions.html">Exhibitions</a>
+                <a href="index.html">Home</a>
+            </div>
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <a href="index.html#about">About Museum MACAN</a>
+                <a href="index.html#photography-focus">Photography Focus</a>
+                <a href="tel:088212604017">Contact</a>
+            </div>
+            <div class="footer-column">
+                <h3>Stay Connected</h3>
+                <p>Follow our latest exhibitions, photography programs, and updates.</p>
+                <a href="https://instagram.com/ziyankhairani">Instagram</a>
+                <a href="https://x.com/eulaliye">X</a>
+                <a href="https://youtube.com/@cortis_bighit">YouTube</a>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">Copyright © 2026 Ziyan Khairani - 250911720677</p>
+    </footer>
+    <script>
+
+        // Data comes from the database: detail.html?id=12 (or the old ?image=wony links)
+        function isi(artwork) {
+            document.title = artwork.judul + ' - Museum MACAN';
+            const img = document.querySelector(".detail-image img");
+            if (artwork.foto) { img.src = artwork.foto; img.alt = artwork.judul; } else { img.style.display = "none"; }
+            document.querySelector(".detail-page h2").textContent = artwork.judul;
+
+            const metadata = document.querySelectorAll(".metadata > div");
+            metadata[0].querySelector("p").textContent = artwork.judul;
+            metadata[1].querySelector("p").textContent = artwork.pembuat || "Not specified";
+            metadata[2].querySelector("p").textContent = artwork.tanggal;
+            metadata[3].querySelector("p").textContent = artwork.medium;
+            metadata[4].querySelector("p").textContent = artwork.kategori;
+
+            const peopleMetadata = document.getElementById("people-metadata");
+            const orang = artwork.people || "";
+            if (orang) {
+                peopleMetadata.style.display = "";
+                peopleMetadata.querySelector("p").textContent = orang;
+            }
+            if (artwork.tags) {
+                const baris = document.createElement("div");
+                baris.innerHTML = "<span>Tags</span><p></p>";
+                baris.querySelector("p").textContent = artwork.tags;
+                document.querySelector(".metadata").appendChild(baris);
+            }
+        }
+
+        fetch("api_koleksi.php" + window.location.search)
+            .then(r => r.ok ? r.json() : Promise.reject())
+            .then(data => isi(data.item))
+            .catch(function () { window.location.href = "collection.html"; });
+    </script>
+
+    <script>
+        const searchInput = document.getElementById('search-input');
+        const searchButton = document.getElementById('search-button');
+
+        function searchCollection() {
+            const keyword = searchInput.value.trim().toLowerCase();
+
+            if (keyword === '') {
+                return;
+            }
+
+            document.body.classList.add('page-exit');
+
+            setTimeout(function () {
+                window.location.href = `collection.html?search=${encodeURIComponent(keyword)}`;
+            }, 400);
+        }
+
+        searchButton.addEventListener('click', searchCollection);
+
+        searchInput.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter') {
+                searchCollection();
+            }
+        });
+    </script>
+
+    <script>
+        const pageLinks = document.querySelectorAll('a[href]');
+
+        pageLinks.forEach(link => {
+            link.addEventListener('click', function (event) {
+                const href = this.getAttribute('href');
+
+                if (
+                    !href ||
+                    href.startsWith('#') ||
+                    href.startsWith('http') ||
+                    href.startsWith('mailto:') ||
+                    href.startsWith('tel:')
+                ) {
+                    return;
+                }
+
+                event.preventDefault();
+
+                document.body.classList.add('page-exit');
+
+                setTimeout(function () {
+                    window.location.href = href;
+                }, 400);
+            });
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Concrete Afterglow - Museum MACAN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo museum macan.jpeg" alt="Museum MACAN logo">
+            <h1>Museum MACAN</h1>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="collection.html">Photography Collection</a>
+            <a href="exhibitions.html">Exhibitions</a>
+            <a href="katalog.php">Database Catalog</a>
+            <a href="book_visit.php">Book a Visit</a>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search collection...">
+            <button type="button" id="search-button">⌕</button>
+        </div>
+        <div class="header-info">
+            <p>DIGITAL ARCHIVE</p>
+            <p>MODERN & CONTEMPORARY ART</p>
+            <p>2026</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="collection-page">
+            <p class="intro-label">MUSEUM MACAN DIGITAL ARCHIVE &middot; EXHIBITION 01</p>
+            <h2>Concrete Afterglow</h2>
+            <div class="intro-line"></div>
+            <p>Curated exhibition concept inspired by urban photography and everyday encounters (<em>GREENGREEN, an album by CORTIS</em>).</p>
+
+            <div class="exhibition-hero">
+                <div class="exhibition-hero-image">
+                    <img src="greengreen.jpeg" alt="Concrete Afterglow exhibition">
+                </div>
+            <div class="exhibition-facts">
+                <span class="exhibition-status" data-start="2026-10-03" data-end="2027-01-31">See dates</span>
+                <dl>
+                    <div><dt>Dates</dt><dd>3 Oct 2026 – 31 Jan 2027</dd></div>
+                    <div><dt>Duration</dt><dd>About 4 months (121 days)</dd></div>
+                    <div><dt>Location</dt><dd>Photography Gallery, Museum MACAN, Jakarta</dd></div>
+                    <div><dt>Opening Hours</dt><dd>Monday – Saturday, 10.00 – 19.00 (last entry 18.30)</dd></div>
+                    <div><dt>Admission</dt><dd>Included with museum admission (Rp 100.000 per person)</dd></div>
+                    <div><dt>Featured Works</dt><dd>3 photographs</dd></div>
+                </dl>
+                <a href="book_visit.php" class="exhibition-book">Book a Visit</a>
+            </div>
+            </div>
+
+            <div class="exhibition-about">
+                <h3>About the Exhibition</h3>
+                <p>Concrete Afterglow looks at the city in the minutes after the light changes: the street still warm, the crowd still moving, and ordinary encounters briefly lit by something that is already fading.</p>
+                <p>Bringing together documentary photographs of daily life, the exhibition follows people at work, in transit, and in shared public spaces, and asks how a single frame can hold both movement and stillness.</p>
+            </div>
+
+            <div class="exhibition-works">
+                <h3>Featured Works</h3>
+                <div class="exhibition-works-grid">
+                <figure>
+                    <a href="detail.html?image=culture2">
+                        <img src="documentary 2.jpeg" alt="Life on the Street">
+                    </a>
+                    <figcaption>
+                        <strong>Life on the Street</strong>
+                        <span>Documentary Photography</span>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <a href="detail.html?image=culture4">
+                        <img src="documentary 4.jpeg" alt="Everyday Moments">
+                    </a>
+                    <figcaption>
+                        <strong>Everyday Moments</strong>
+                        <span>Documentary Photography</span>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <a href="detail.html?image=culture5">
+                        <img src="documentary 5.jpeg" alt="Working in Rhythm">
+                    </a>
+                    <figcaption>
+                        <strong>Working in Rhythm</strong>
+                        <span>Documentary Photography</span>
+                    </figcaption>
+                </figure>
+                </div>
+            </div>
+        </section>
+
+        <div class="exhibition-cta">
+            <p>Continue exploring photographic exhibitions.</p>
+            <a href="exhibitions.html">← Back to Exhibitions</a>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Visit</h3>
+                <h4>Opening Hours</h4>
+                <p>
+                    Monday – Saturday<br>
+                    10.00 – 19.00<br>
+                    Last entry: 18.30
+                </p>
+                <p>
+                    Museum MACAN<br>
+                    Jakarta, Indonesia
+                </p>
+            </div>
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="collection.html">Photography Collection</a>
+                <a href="exhibitions.html">Exhibitions</a>
+                <a href="index.html">Home</a>
+            </div>
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <a href="index.html#about">About Museum MACAN</a>
+                <a href="index.html#photography-focus">Photography Focus</a>
+                <a href="tel:088212604017">Contact</a>
+            </div>
+            <div class="footer-column">
+                <h3>Stay Connected</h3>
+                <p>Follow our latest exhibitions, photography programs, and updates.</p>
+                <a href="https://instagram.com/ziyankhairani" target="_blank">Instagram</a>
+                <a href="https://x.com/eulaliye" target="_blank">X</a>
+                <a href="https://youtube.com/@cortis_bighit" target="_blank">YouTube</a>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">Copyright © 2026 Ziyan Khairani - 250911720677</p>
+    </footer>
+
+    <script>
+        const searchInput = document.getElementById('search-input');
+        const searchButton = document.getElementById('search-button');
+
+        function searchCollection() {
+            const keyword = searchInput.value.trim().toLowerCase();
+
+            if (keyword === '') {
+                return;
+            }
+
+            document.body.classList.add('page-exit');
+
+            setTimeout(function () {
+                window.location.href = `collection.html?search=${encodeURIComponent(keyword)}`;
+            }, 400);
+        }
+
+        searchButton.addEventListener('click', searchCollection);
+
+        searchInput.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter') {
+                searchCollection();
+            }
+        });
+    </script>
+
+    <script>
+        document.querySelectorAll('.exhibition-status[data-start]').forEach(function (el) {
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+            const start = new Date(el.dataset.start + 'T00:00:00');
+            const end = new Date(el.dataset.end + 'T00:00:00');
+
+            if (today < start) {
+                el.textContent = 'Opening soon';
+                el.classList.add('status-soon');
+            } else if (today > end) {
+                el.textContent = 'Closed';
+                el.classList.add('status-closed');
+            } else {
+                el.textContent = 'Now on view';
+                el.classList.add('status-open');
+            }
+        });
+    </script>
+
+    <script>
+        const pageLinks = document.querySelectorAll('a[href]');
+
+        pageLinks.forEach(link => {
+            link.addEventListener('click', function (event) {
+                const href = this.getAttribute('href');
+
+                if (
+                    !href ||
+                    href.startsWith('#') ||
+                    href.startsWith('http') ||
+                    href.startsWith('mailto:') ||
+                    href.startsWith('tel:')
+                ) {
+                    return;
+                }
+
+                event.preventDefault();
+
+                document.body.classList.add('page-exit');
+
+                setTimeout(function () {
+                    window.location.href = href;
+                }, 400);
+            });
+        });
+    
+        window.addEventListener('pageshow', function (event) {
+            if (event.persisted) {
+                document.body.classList.remove('page-exit');
+            }
+        });
+    </script>
+
+</body>
+
+</html>
